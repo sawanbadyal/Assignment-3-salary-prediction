@@ -1,6 +1,7 @@
 # Salary Prediction using Polynomial Regression
 
 **Name:** Sawanpreet Singh Badyal 
+
 **Registration Number:** 23BAI10793  
 **Application Number:** IN26010801 
 **Batch Number:** 1A  
