@@ -2,7 +2,7 @@
 
 **Name:** Sawanpreet Singh Badyal   
 **Registration Number:** 23BAI10793  
-**Application Number:** IN26010801 
+**Application Number:** IN26010801   
 **Batch Number:** 1A  
 **Email:** sawanpreet.23bai10793@vitbhopal.ac.in
 
